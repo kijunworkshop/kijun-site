@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>KMS-1 mounting standard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#f4f1ea}
+a{color:#1b1a18}a:hover{color:#b33a2e}
+.t{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px;line-height:1.6}
+.t th,.t td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid #d8d2c4}
+.t thead th{font-weight:500;font-size:13px;color:#5a564f;border-bottom:1px solid #1b1a18}
+.t tbody th{font-weight:700}
+</style>
+</head>
+<body>
+<div style="background: #f4f1ea; color: #1b1a18; font-family: 'Zen Kaku Gothic New', Inter, sans-serif">
+<header style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 5%; border-bottom: 1px solid #d8d2c4">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<span style="width: 32px; height: 32px; background: #b33a2e; color: #f4f1ea; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 12px; line-height: 1.05"><span>基</span><span>準</span></span>
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 20px; letter-spacing: 6px">KIJUN</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px"><a href="standards.html" style="text-decoration: none">Standards</a><a href="k01-buck.html" style="text-decoration: none">The 1:10 buck</a><a href="index.html#commission" style="text-decoration: none">Commissions</a><a href="index.html#build" style="text-decoration: none">The build</a></nav>
+</header>
+
+<section style="border-bottom: 1px solid #d8d2c4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 5% 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 2px; color: #6e6a62"><a href="standards.html" style="text-decoration: none; color: #6e6a62">Standards</a> / KMS-1</p>
+<h1 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 52px; line-height: 1.12">KMS-1 Mounting standard</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.9; color: #3d3a35">One coordinate system and one set of interface points per car, used unchanged by the 3D model, the 1:10 working buck and the full-size plug.</p>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #1b1a18; font-size: 14px">
+<div style="padding: 14px 0; border-bottom: 1px solid #d8d2c4"><dt style="color: #5a564f; font-size: 12px">Status</dt><dd style="margin: 4px 0 0">Draft, for sign-off</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #d8d2c4"><dt style="color: #5a564f; font-size: 12px">Applies to</dt><dd style="margin: 4px 0 0">Every car</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #d8d2c4"><dt style="color: #5a564f; font-size: 12px">First car sheet</dt><dd style="margin: 4px 0 0">K01-MS, a 1995 BCNR33 shell</dd></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #d8d2c4"><dt style="color: #5a564f; font-size: 12px">Units</dt><dd style="margin: 4px 0 0">mm, full size is the master</dd></div>
+</dl>
+</div>
+</section>
+
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 5% 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<nav aria-label="Sections" style="flex: 1 1 200px; max-width: 240px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; border-top: 1px solid #1b1a18; padding-top: 16px">
+<a href="#s1" style="text-decoration: none">1 · The one rule</a><a href="#s2" style="text-decoration: none">2 · Datum system</a><a href="#s3" style="text-decoration: none">3 · Interface points</a><a href="#s4" style="text-decoration: none">4 · 1:10 working buck</a><a href="#s5" style="text-decoration: none">5 · Full-size plug</a><a href="#s6" style="text-decoration: none">6 · Scanning the shell</a><a href="#s7" style="text-decoration: none">7 · Names and versions</a><a href="#s8" style="text-decoration: none">8 · Adding a car</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 80px">
+
+<section id="s1" style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">1 · The one rule</h2>
+<p style="margin: 0; font-family: 'Shippori Mincho', serif; font-size: 26px; line-height: 1.5">Nothing is positioned by eye or by another part. Every feature on the model, buck and plug is dimensioned in body coordinates from the factory datum.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">KMS-1 is the same for every car. Each car then gets its own car sheet, K01-MS for the first, listing its datum, hardpoints and interface points in that car’s coordinates. The buck is the master scaled by exactly 1/10, except the fastener and print features, which keep fixed sizes.</p>
+</section>
+
+<section id="s2" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">2 · Datum system</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">Kijun uses the body axes of the factory dimension chart, so every coordinate can be checked on the car with a tram gauge. The derived coordinates already reproduce 127 of 130 printed chart dimensions within ±1.2 mm.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 12%">Axis</th><th scope="col" style="width: 38%">Direction</th><th scope="col" style="width: 50%">Zero</th></tr></thead>
+<tbody>
+<tr><th scope="row">X</th><td>Rearward</td><td>Front-most chart station, A/a</td></tr>
+<tr><th scope="row">Y</th><td>Positive to the right-hand side</td><td>Vehicle centreline</td></tr>
+<tr><th scope="row">Z</th><td>Up</td><td>The factory datum line, 基準線</td></tr>
+</tbody></table></div>
+<h3 style="margin: 8px 0 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 21px">A best fit, so one damaged point cannot tilt the car</h3>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 24%">Datum</th><th scope="col" style="width: 50%">Defined by</th><th scope="col" style="width: 26%">Fixes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Primary, Z = 0</th><td>Centring gauge stations C, F, I, L, Q, R, best fit to their chart heights</td><td>Pitch, roll, height</td></tr>
+<tr><th scope="row">Secondary, Y = 0</th><td>Mid-points of the mirror pairs C, F, I, L, Q</td><td>Yaw, side offset</td></tr>
+<tr><th scope="row">Tertiary, X = 0</th><td>The fitted station positions along X, from A</td><td>Fore and aft</td></tr>
+</tbody></table></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">A station more than 3 mm from its chart position after the fit is dropped and the fit run again. The residuals go on the car sheet, so a buyer sees how true the shell is.</p>
+<h3 style="margin: 8px 0 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 21px">Check hardpoints prove the fit, within ±3 mm</h3>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 26%">Point</th><th scope="col" style="width: 14%">X</th><th scope="col" style="width: 16%">Y</th><th scope="col" style="width: 10%">Z</th><th scope="col" style="width: 34%">Use</th></tr></thead>
+<tbody>
+<tr><th scope="row">D/d front strut tops</th><td>629</td><td>∓488</td><td>764</td><td>Upper body check, front</td></tr>
+<tr><th scope="row">O/o rear damper tops</th><td>3433</td><td>∓480</td><td>840</td><td>Upper body check, rear</td></tr>
+<tr><th scope="row">B/b front rail fronts</th><td>40</td><td>∓370</td><td>250</td><td>Front bumper zone reference</td></tr>
+<tr><th scope="row">S/s rear rail ends</th><td>4150 / 4075</td><td>−580 / 530</td><td>385</td><td>Rear bumper zone reference, not symmetric</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s3" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">3 · Interface points</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">An interface point is where a new part bolts, clips or locates to the car. On the car it is a factory fixing, so a keeper shell never needs new holes. On the buck and the plug it becomes a locating feature.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px; align-items: center; background: #ebe6db; padding: 32px">
+<svg viewBox="0 0 320 180" role="img" aria-label="A panel located by one round hole, one slot pointing at it and two magnets" style="width: 100%; height: auto">
+<path d="M20 150 C30 70 90 30 170 26 L300 30 L300 150 Z" fill="none" stroke="#1b1a18" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="90" cy="110" r="8" fill="none" stroke="#1b1a18" stroke-width="1.3"/><circle cx="90" cy="110" r="1.6" fill="#1b1a18"/>
+<rect x="232" y="102" width="34" height="16" rx="8" fill="none" stroke="#1b1a18" stroke-width="1.3"/>
+<path d="M98 110 H232" stroke="#b8933a" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="170" cy="60" r="7" fill="#1b1a18"/><circle cx="262" cy="56" r="7" fill="#1b1a18"/>
+<g font-family="Zen Kaku Gothic New, sans-serif" font-size="12" fill="#1b1a18"><text x="90" y="138" text-anchor="middle">L1</text><text x="249" y="138" text-anchor="middle">L2</text><text x="170" y="86" text-anchor="middle">C</text><text x="262" y="82" text-anchor="middle">C</text></g>
+</svg>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.75">
+<span><strong>L1 primary.</strong> A round locator. Fixes two directions.</span>
+<span><strong>L2 secondary.</strong> A slot, its long axis pointing at L1. Fixes rotation.</span>
+<span><strong>C clamp.</strong> Holds only. As many as the part needs.</span>
+<span style="color: #3d3a35">One L1, one L2, any number of C. A part can only fit one way.</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">Every point records its position to 0.1 mm, its normal, its type (hole, stud, clip slot, flange edge or pad), its role and the factory fixing it uses.</p>
+<h3 style="margin: 8px 0 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 21px">Zones, each with a keep-out envelope</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 0 28px">
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">FB</span>
+<span style="font-size: 15px">Front bumper</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the B/b rail fronts</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">SP</span>
+<span style="font-size: 15px">Front splitter</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the ground plane</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">SK</span>
+<span style="font-size: 15px">Side skirts</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the sill pinch weld line</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">AF / AR</span>
+<span style="font-size: 15px">Front and rear arches</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the wheel centres</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">RB</span>
+<span style="font-size: 15px">Rear bumper</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the S/s rail ends</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">DF</span>
+<span style="font-size: 15px">Rear diffuser</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the ground plane and S/s</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">WG</span>
+<span style="font-size: 15px">Wing</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the boot lid stud holes</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d8d2c4">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">BN</span>
+<span style="font-size: 15px">Bonnet</span>
+<span style="font-size: 13px; line-height: 1.6; color: #5a564f">From the hinge axis and bay points</span>
+</div>
+
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">The envelope is the volume a new part may fill without touching the shell, the wheels at full lock and bump, or the bonnet and boot opening arcs. It is a body in the Fusion master, so clearance is one interference check.</p>
+</section>
+
+<section id="s4" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">4 · The 1:10 working buck</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">The full-size master scaled by exactly 1/10 about the body origin, never remodelled by hand. Positions scale; fastener and print features do not. Each socket sits on a 10 × 10 mm pad, normal to the point, so a part seats on a flat face and not on curved bodywork.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 22%">Role</th><th scope="col" style="width: 42%">Socket on the buck</th><th scope="col" style="width: 36%">Feature on a printed part</th></tr></thead>
+<tbody>
+<tr><th scope="row">L1 primary</th><td>Ø3.0 mm hole for a 3 × 10 mm steel dowel</td><td>Ø3.0 mm hole, dowel shared</td></tr>
+<tr><th scope="row">L2 secondary</th><td>3.0 × 4.5 mm slot, long axis pointing at L1</td><td>Ø3.0 mm hole</td></tr>
+<tr><th scope="row">C clamp</th><td>Ø8 × 3 mm magnet pocket</td><td>Ø8 × 3 mm magnet pocket, opposite pole</td></tr>
+<tr><th scope="row">Screwed, optional</th><td>M3 heat-set insert</td><td>Ø3.4 mm clearance hole</td></tr>
+</tbody></table></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">The buck stands on a base plate whose top face is Z = 0, located by three Ø4 mm pins at scaled datum stations: a round hole at F, a slot at f to fix yaw, and a clearance hole at L to fix pitch. 1:18 and 1:64 are display scales from the same master. They carry no sockets and make no fit promise.</p>
+<a href="k01-buck.html" style="font-size: 14px; text-decoration: none; border-bottom: 1px solid #1b1a18; padding-bottom: 3px; align-self: flex-start">The K01 buck, print allowances and files</a>
+</section>
+
+<section id="s5" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">5 · The full-size plug</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">Cut on the router directly in body coordinates, so its pilots land on the car’s factory fixings. Every plug is built on a faced datum board with Ø10 mm reamed dowel holes every 200 mm, at round body coordinates. Only the dowel holes are datums, never the board’s edges. A block that is flipped goes back on the same two dowels.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 18%">Role</th><th scope="col" style="width: 40%">On the plug</th><th scope="col" style="width: 42%">Carried into the mould and part as</th></tr></thead>
+<tbody>
+<tr><th scope="row">L1</th><td>Ø6 mm pilot, normal to the point</td><td>A moulded dimple, drilled to size after demould</td></tr>
+<tr><th scope="row">L2</th><td>Ø6 mm pilot</td><td>A dimple, drilled as a slot in the part</td></tr>
+<tr><th scope="row">C</th><td>Ø3 mm pilot</td><td>A dimple, drilled to the fastener size</td></tr>
+<tr><th scope="row">Zone edge</th><td>1 mm scribed line at the trim edge</td><td>The trim line in the mould</td></tr>
+</tbody></table></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">The plug surface is the part’s show face. Draft, at least 2° and aiming for 5°, and mould flanges are added outside the trim line only. Before release, every pilot must sit within ±1 mm of its body coordinates, measured from the board dowels.</p>
+</section>
+
+<section id="s6" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">6 · Scanning the shell</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">The scan must capture the datum stations and every interface point as measurable features, not just surface. Printed datum adapters sit in each station hole and carry a 25 mm matt sphere at a known offset; interface points get domed markers; two scale bars lie beside the shell.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 24px">
+<div style="border-top: 2px solid #1b1a18; padding-top: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 30px">±1 mm</span><span style="font-size: 14px; color: #3d3a35">Tram dimensions off the aligned scan, against the tape</span></div>
+<div style="border-top: 2px solid #1b1a18; padding-top: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 30px">±0.5 mm</span><span style="font-size: 14px; color: #3d3a35">Scale bars against their certified length</span></div>
+<div style="border-top: 2px solid #1b1a18; padding-top: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 30px">±3 mm</span><span style="font-size: 14px; color: #3d3a35">Each datum station against the chart, or flagged on the car sheet</span></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #5a564f">Acceptance figures to be confirmed against the replacement scanner. The method is set out in KSA-1.</p>
+</section>
+
+<section id="s7" style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">7 · Names and versions</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">Every car gets a Kijun code, so no name carries a vehicle maker’s marks. Every point in the Fusion master is a named construction point.</p>
+<div style="background: #1b1a18; color: #f4f1ea; padding: 36px 32px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px">
+
+<div style="display: flex; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 44px; line-height: 1">K01</span><span style="font-size: 12px; letter-spacing: 1px; color: #cfc9bd">car</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-size: 40px; line-height: 1; color: #6e6a62">-</span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 44px; line-height: 1">FB</span><span style="font-size: 12px; letter-spacing: 1px; color: #cfc9bd">zone</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-size: 40px; line-height: 1; color: #6e6a62">-</span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 44px; line-height: 1">L1</span><span style="font-size: 12px; letter-spacing: 1px; color: #cfc9bd">role</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-size: 40px; line-height: 1; color: #6e6a62">-</span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 44px; line-height: 1">01</span><span style="font-size: 12px; letter-spacing: 1px; color: #cfc9bd">number</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-size: 40px; line-height: 1; color: #6e6a62">-</span>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 44px; line-height: 1">L</span><span style="font-size: 12px; letter-spacing: 1px; color: #cfc9bd">side</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-size: 40px; line-height: 1; color: #6e6a62"></span>
+</div>
+
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3d3a35">Files follow car, item, scale, version: K01_buck-front_1-10_v1.0.0.3mf. A part states the standard it was designed to, such as K01-MS 1.x, and fits any buck or plug with the same major number.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 40%">Change to the car sheet</th><th scope="col" style="width: 26%">Version step</th><th scope="col" style="width: 34%">Parts already designed</th></tr></thead>
+<tbody>
+<tr><th scope="row">A point or datum moves, or is removed</th><td>Major, 1.x.x to 2.0.0</td><td>May not fit, needs a check</td></tr>
+<tr><th scope="row">A point or zone is added</th><td>Minor, 1.0 to 1.1</td><td>Still fit</td></tr>
+<tr><th scope="row">Surface refined, typo fixed</th><td>Patch, 1.0.0 to 1.0.1</td><td>Still fit</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="s8" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">8 · Adding a car</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">The same seven steps make the car sheet for every car. The rules and socket sizes stay the same. If no factory chart exists, the car is not added.</p>
+<ol style="margin: 0; padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.75">
+<li>Transcribe the factory body chart into body coordinates and check it reproduces the printed dimensions.</li>
+<li>Assign the car code and create its Fusion master, datum points loaded by script.</li>
+<li>Choose the interface points for each zone from the factory fixings.</li>
+<li>Print the datum adapters and markers for that car’s hole sizes.</li>
+<li>Tram, target and scan the shell, then align and accept it.</li>
+<li>Release the car sheet, version 1.0.0.</li>
+<li>Generate the buck and plug files, print one buck and check every socket against a test part before sale.</li>
+</ol>
+</section>
+</main>
+</div>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 28px 5% 40px; border-top: 1px solid #d8d2c4; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 12px; letter-spacing: 1px; color: #6e6a62"><span>Kijun 基準 · a one-person studio</span><span>Not affiliated with or endorsed by any vehicle maker</span></footer>
+</div>
+
+</body>
+</html>

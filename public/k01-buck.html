@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>K01 working buck</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#f4f1ea}
+a{color:#1b1a18}a:hover{color:#b33a2e}
+.t{width:100%;min-width:520px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px;line-height:1.6}
+.t th,.t td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid #d8d2c4}
+.t thead th{font-weight:500;font-size:13px;color:#5a564f;border-bottom:1px solid #1b1a18}
+.t tbody th{font-weight:700}
+</style>
+</head>
+<body>
+<div style="background: #f4f1ea; color: #1b1a18; font-family: 'Zen Kaku Gothic New', Inter, sans-serif">
+<header style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 5%; border-bottom: 1px solid #d8d2c4">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<span style="width: 32px; height: 32px; background: #b33a2e; color: #f4f1ea; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 12px; line-height: 1.05"><span>基</span><span>準</span></span>
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 20px; letter-spacing: 6px">KIJUN</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px"><a href="standards.html" style="text-decoration: none">Standards</a><a href="k01-buck.html" style="text-decoration: none">The 1:10 buck</a><a href="index.html#commission" style="text-decoration: none">Commissions</a><a href="index.html#build" style="text-decoration: none">The build</a></nav>
+</header>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 40px 5% 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 2px; color: #6e6a62">K01 · fits BCNR33 · built to KMS-1</p>
+<h1 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 52px; line-height: 1.12">The K01 working buck, 1:10</h1>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.9; color: #3d3a35">The full-size master scaled by exactly 1/10, with a standard socket at every interface point. Print a part, seat it, look at it from every side, change it, seat it again. What fits here fits the plug, and the plug fits the car.</p>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 8px 5% 72px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; width: 100%; aspect-ratio: 1680 / 760">
+<img src="assets/k01-buck.webp" alt="Render of the 1:10 buck lifted off its base plate, with the locating pins, two sockets and the split line marked" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<div style="position: absolute; left: 35.6%; top: 50.6%; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -100%); margin-top: 5px; pointer-events: none">
+<span style="font-size: 12px; line-height: 1.3; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap">Socket K01-FB-L1-01-L</span>
+<span style="width: 1px; height: 26px; background: #1b1a18"></span>
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #f4f1ea; border: 1.5px solid #1b1a18; box-sizing: border-box"></span>
+</div>
+<div style="position: absolute; left: 57.5%; top: 47.0%; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -100%); margin-top: 5px; pointer-events: none">
+<span style="font-size: 12px; line-height: 1.3; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap">Socket K01-SK-C-02-L</span>
+<span style="width: 1px; height: 26px; background: #1b1a18"></span>
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #f4f1ea; border: 1.5px solid #1b1a18; box-sizing: border-box"></span>
+</div>
+<div style="position: absolute; left: 57.2%; top: 15.5%; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -100%); margin-top: 5px; pointer-events: none">
+<span style="font-size: 12px; line-height: 1.3; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap">Split at X 2000, printed version</span>
+<span style="width: 1px; height: 26px; background: #1b1a18"></span>
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #f4f1ea; border: 1.5px solid #1b1a18; box-sizing: border-box"></span>
+</div>
+<span style="position: absolute; left: 46.9%; top: 70.0%; transform: translate(-50%, 6px); font-size: 12px; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap; pointer-events: none">P1</span>
+<span style="position: absolute; left: 62.2%; top: 62.0%; transform: translate(-50%, 6px); font-size: 12px; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap; pointer-events: none">P3</span>
+<span style="position: absolute; left: 78.3%; top: 54.7%; transform: translate(12px, -50%); font-size: 12px; color: #1b1a18; background: #f4f1ea; padding: 2px 6px; white-space: nowrap; pointer-events: none">Datum edge</span>
+</div>
+<figcaption style="font-size: 13px; line-height: 1.7; color: #5a564f; max-width: 760px">Shown lifted off the base plate. It seats on three pins. P2 is on the far side, behind the front bumper. About 468 mm long, to be confirmed from the scan. Rendered from a placeholder model until the shell is scanned.</figcaption>
+</figure>
+</section>
+
+<section style="background: #ebe6db; border-top: 1px solid #d8d2c4; border-bottom: 1px solid #d8d2c4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 5%; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 32px">Title block</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); border-top: 1px solid #1b1a18; border-left: 1px solid #1b1a18">
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Scale</span>
+<span style="font-size: 16px; line-height: 1.5">1:10 exactly, about the body origin</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Car standard</span>
+<span style="font-size: 16px; line-height: 1.5">K01-MS 1.x</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Overall</span>
+<span style="font-size: 16px; line-height: 1.5">About 468 × 178 × 136 mm, to be confirmed</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Base</span>
+<span style="font-size: 16px; line-height: 1.5">Top face Z = 0, three Ø4 mm pins</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">L1 · L2 · C</span>
+<span style="font-size: 16px; line-height: 1.5">Ø3 dowel · 3 × 4.5 slot · Ø8 × 3 magnet</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Pads</span>
+<span style="font-size: 16px; line-height: 1.5">10 × 10 mm, normal to each point</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">Mesh</span>
+<span style="font-size: 16px; line-height: 1.5">0.01 mm chordal at 1:10, watertight</span>
+</div>
+
+<div style="padding: 16px 18px; border-right: 1px solid #1b1a18; border-bottom: 1px solid #1b1a18; display: flex; flex-direction: column; gap: 6px; background: #f4f1ea">
+<span style="font-size: 12px; color: #5a564f">File</span>
+<span style="font-size: 16px; line-height: 1.5">K01_buck-front_1-10_v1.0.0</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px 5%">
+<h2 style="margin: 0 0 40px; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 36px">Two ways to have one</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 40px">
+<div style="background: #1b1a18; color: #f4f1ea; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; letter-spacing: 2px; color: #cfc9bd">Made by Kijun</span>
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 28px">Master buck</span>
+<span style="font-size: 15px; line-height: 1.8; color: #cfc9bd">Milled in one piece on the router from a tooling board block about 500 × 200 × 150 mm. The sockets are drilled in the same setup, so they sit on the datum. Takes clay well.</span>
+<span style="font-size: 14px; color: #f4f1ea; border-top: 1px solid #4a4640; padding-top: 14px">Physical bucks are made and sold by Kijun only · price at release</span>
+</div>
+<div style="border: 1px solid #1b1a18; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; letter-spacing: 2px; color: #5a564f">Print it yourself</span>
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 28px">Printed buck file</span>
+<span style="font-size: 15px; line-height: 1.8; color: #3d3a35">For FDM. One split at X 2000 full size, 200 mm at 1:10, so both halves fit a 256 mm bed. The split face carries two Ø4 mm dowel holes and two 8 × 3 mm magnet pockets.</span>
+<span style="font-size: 14px; border-top: 1px solid #d8d2c4; padding-top: 14px">For your own design work, under the licence · price at release</span>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #d8d2c4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 32px">Print allowances</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">The allowances live in your part file as parameters, never in the buck, so the buck stays true to scale. Most 1:10 panels, bumpers at 178 mm wide, wings and skirts in two pieces, fit a 256 mm bed.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 50%">Allowance</th><th scope="col" style="width: 25%">FDM</th><th scope="col" style="width: 25%">Resin</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hole oversize</th><td>+0.2 mm</td><td>+0.1 mm</td></tr>
+<tr><th scope="row">Gap, part to buck surface</th><td>0.3 mm</td><td>0.15 mm</td></tr>
+<tr><th scope="row">Minimum wall</th><td>1.2 mm</td><td>0.8 mm</td></tr>
+</tbody></table></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 32px">In every pack</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">Every pack opens the same way in any CAD tool: in mm, at the body origin, with the same tree and the same names. If the STEP and a mesh disagree, the STEP is correct.</p>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #1b1a18">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">CAD / .step</span><span style="color: #5a564f">Surfaces and solids, the master</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">MESH / .3mf, .stl</span><span style="color: #5a564f">Print meshes, units in the 3MF</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">DATA / points .csv</span><span style="color: #5a564f">Every named point with its normal</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">Check sheet</span><span style="color: #5a564f">Measured error for this pack</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">Car sheet</span><span style="color: #5a564f">Datum fit, hardpoints, every point</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">LICENCE.pdf</span><span style="color: #5a564f">Terms for the tier bought</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">README.txt</span><span style="color: #5a564f">Contents, versions, how to open</span></div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-bottom: 1px solid #d8d2c4; font-size: 15px"><span style="font-weight: 500">CHECKSUMS.txt</span><span style="color: #5a564f">SHA-256 of every file</span></div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #ebe6db; border-top: 1px solid #d8d2c4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 32px">The check sheet</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #3d3a35">One page, shipped with every pack. It states what was measured on that scan, how and when, and who checked it. The accuracy class is set by the worse of the scale bar error and the surface deviation. The tram check is pass or fail at ±1 mm, because a tape cannot prove better than that.</p>
+<p style="margin: 0; font-size: 14px; color: #5a564f">Shown blank: the figures come from each pack’s own scan.</p>
+</div>
+<div style="background: #fbfaf6; border: 1px solid #cfc8b8; padding: 28px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 1px 0 #d8d2c4">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 2px solid #1b1a18; padding-bottom: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px">Check sheet</span><span style="font-size: 13px; color: #5a564f">K01 · front hardpoint pack · v1.0.0 · K01-MS 1.0.0</span></div>
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 13px; color: #5a564f; border: 1px solid #5a564f; padding: 4px 8px">Class ·</span>
+</div>
+<div style="display: flex; flex-direction: column">
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Scan date, scanner and serial</span><span style="color: #6e6a62">·</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Scanner qualified</span><span style="color: #6e6a62">·</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Air temperature, start and end</span><span style="color: #6e6a62">· °C</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Session length error</span><span style="color: #6e6a62">· mm</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Scale bar error</span><span style="color: #6e6a62">· mm</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Tram check, ±1 mm</span><span style="color: #6e6a62">pass or fail</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Datum fit, RMS and largest</span><span style="color: #6e6a62">· mm</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Hardpoint check, ±3 mm</span><span style="color: #6e6a62">pass or fail</span></div>
+
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px dotted #cfc8b8; font-size: 14px"><span>Surface deviation, 95 % and largest</span><span style="color: #6e6a62">· mm</span></div>
+
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px">
+<svg viewBox="0 0 220 70" role="img" aria-label="Space for the colour deviation map of the surface against the scan" style="width: 60%; height: auto"><path d="M10 56 C8 46 14 40 24 38 C70 32 110 30 128 29 C140 20 152 12 166 10 C184 9 196 12 202 18 C208 28 210 40 208 52 L206 56 Z" fill="#ebe6db" stroke="#1b1a18" stroke-width="1"/><text x="110" y="68" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-size="9" fill="#5a564f">deviation map</text></svg>
+<div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 12px; color: #5a564f">Scanned and checked</span><span style="width: 38px; height: 38px; background: #b33a2e; color: #f4f1ea; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 14px; line-height: 1.05; transform: rotate(-3deg)"><span>基</span><span>準</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px 5%">
+<h2 style="margin: 0 0 12px; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 32px">What the licence lets you do</h2>
+<p style="margin: 0 0 32px; max-width: 680px; font-size: 16px; line-height: 1.85; color: #3d3a35">You licence the model; you own your designs. Contact geometry, the strip where your part meets the car, can travel with your design files. The model itself never does.</p>
+<div style="overflow-x: auto"><table class="t">
+<thead><tr><th scope="col" style="width: 34%">You may</th><th scope="col" style="width: 22%">Personal</th><th scope="col" style="width: 22%">Commercial</th><th scope="col" style="width: 22%">Plug commission</th></tr></thead>
+<tbody>
+<tr><th scope="row">Design and make parts for your own car</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Sell physical parts from your designs</th><td>No</td><td>Yes, no limit</td><td>Yes, from your plug and mould</td></tr>
+<tr><th scope="row">Share files of your designs</th><td>Free sharing, contact geometry only</td><td>Yes, contact geometry only</td><td>Yes, contact geometry only</td></tr>
+<tr><th scope="row">Share or sell the Kijun model</th><td>No</td><td>No</td><td>No</td></tr>
+</tbody></table></div>
+<p style="margin: 16px 0 0; font-size: 13px; color: #5a564f">KLT-1 is a draft for a solicitor’s review. Nothing is sold until it is final. Not for safety-critical parts.</p>
+</section>
+
+<section style="background: #1b1a18; color: #f4f1ea">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 30px">For the desk: 1:18 and 1:64</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #cfc9bd">The bare shell on its rotisserie at 1:18, and restoration-bay pieces at 1:64. Scaled from the same master, made to be looked at. They carry no sockets and make no fit promise.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end"><label for="em4" style="position: absolute; left: -9999px">Email</label><input id="em4" type="email" placeholder="Your email, for the K01 release" style="flex: 1 1 260px; min-height: 48px; background: transparent; color: #f4f1ea; border: 0; border-bottom: 1px solid #f4f1ea; padding: 0 4px; font-size: 16px; font-family: inherit"><button type="button" style="min-height: 48px; background: #f4f1ea; color: #1b1a18; border: 0; padding: 0 28px; font-size: 15px; letter-spacing: 2px; font-family: inherit">Join</button></div>
+</div>
+</section>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 28px 5% 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 12px; letter-spacing: 1px; color: #6e6a62"><span>Kijun 基準 · a one-person studio</span><span>Not affiliated with or endorsed by any vehicle maker</span></footer>
+</div>
+
+</body>
+</html>
